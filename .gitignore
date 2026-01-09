@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Builds
+build/
+client/build/
+
+# Hardhat
+artifacts/
+cache/
+client/artifacts/
+client/cache/
+typechain/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+
+# Env
+.env
+client/.env
+
+# Logs
+*.log
+
+# Editor/OS
+.DS_Store
+.idea/
+.vscode/
